@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dynamic Lyrics – 1曲</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="bg"></div>
+  <div id="app">
+<div id="song-info">
+　<img id="jacket" src="jacket.jpg" alt="jacket">
+  <div id="song-title">トレモロ</div>
+  <div id="artist-name">原因は自分にある。</div>
+</div>
+
+    <div id="lyrics"></div>
+
+    <div id="controls">
+  <div id="timeRow">
+    <span id="currentTime">0:00</span>
+    <span id="remainingTime">-3:48</span>
+  </div>
+
+  <input type="range" id="slider" min="0" max="229" step="0.01" value="0">
+
+  <div id="playerButtons">
+    <button id="playBtn" class="play"></button>
+    <button id="pauseBtn" class="pause" style="display:none"></button>
+  </div>
+</div>
+  <audio id="audio" src="toremoro.m4a"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
